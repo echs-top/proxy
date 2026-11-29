@@ -98,6 +98,7 @@ rlog.popin.cc
 +.analytics.sve.cc
 +.api.sve.cc
 +.api.taboola.sve.cc
++.uads.cc
 +.ufile.cc
 +.ujian.cc
 +.dlog-config.uu.cc
