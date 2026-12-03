@@ -177,6 +177,7 @@ rlog.popin.cc
 +.c.mse.360.cn
 +.agd.p.360.cn
 +.agd2.p.360.cn
++.agt.p.360.cn
 +.tr.p.360.cn
 +.eul.s.360.cn
 +.g.s.360.cn
@@ -3465,6 +3466,7 @@ adx-os.bridgeoos.com
 +.l1.britannica.com
 +.broadcastbed.com
 +.broadstreetads.com
++.session-replay.browser-intake-datadoghq.com
 +.p9-ad-sign.byteimg.com.bsgslb.com
 +.btfclfeqc9.com
 +.s.btime.com
@@ -4995,6 +4997,7 @@ firebaselogging-pa.googleapis.com
 +.gr8psejq9.com
 +.click.mkt.grab.com
 +.ads.gradfinder.com
++.grammarbaby.com
 +.granbbkzs3.com
 +.grandfatherguitar.com
 +.granlite.com
@@ -6598,6 +6601,7 @@ adui.tg.meitu.com
 +.metaversemolecule.com
 +.werbung.meteoxpress.com
 +.methodcash.com
++.tracker.metricool.com
 +.metrilo.com
 +.mf6xyfh3c.com
 +.mfadsrvr.com
@@ -7238,6 +7242,7 @@ sms.ads.oppomobile.com
 +.marketing.osijek031.com
 +.js-api.otherlevels.com
 +.js-tags.otherlevels.com
++.otidapi.com
 +.ad.otomedream.com
 t002.ottcn.com
 +.oudw850vbx.com
@@ -9187,6 +9192,7 @@ ulogs.umengcloud.com
 +.understoodocean.com
 +.undertone.com
 +.adserving.unibet.com
++.unifybots.com
 +.unionli.com
 +.unionsy.com
 +.oas.uniontrib.com
@@ -10859,6 +10865,7 @@ m.ad.zhangyue.com
 +.oas.benchmark.fr
 +.pub.club-internet.fr
 +.e-m.fr
++.tracking.effinity.fr
 +.pub.hardware.fr
 +.leadplace.fr
 +.f7ds.liberation.fr
@@ -11111,6 +11118,7 @@ cdn.liftoff-creatives.io
 +.openinstall.io
 +.analytics.ostr.io
 +.p-n.io
++.pangle.io
 +.partnerlinks.io
 +.app.pendo.io
 +.piano.io
@@ -11127,6 +11135,7 @@ cdn.liftoff-creatives.io
 +.parachutehome.sjv.io
 +.smart-traffik.io
 +.storetail.io
++.synctrack.io
 +.tend.io
 +.throtle.io
 +.trafficrouter.io
