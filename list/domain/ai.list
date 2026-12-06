@@ -152,10 +152,12 @@ notebooklm-pa.googleapis.com
 +.oaiusercontent.com
 +.ollama.com
 +.openai.com
++.openaimerge.com
 +.perplexity.com
 +.poe.com
 +.qoder.com
 openai.qualtrics.com
++.searchgpt.com
 +.sora.com
 +.spicywriter.com
 +.windsurf.com
@@ -187,8 +189,10 @@ ai.google.dev
 +.elevenlabs.io
 +.minimax.io
 +.notegpt.io
+o207216.ingest.sentry.io
 o33249.ingest.sentry.io
 o1158394.ingest.us.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.us.sentry.io
 +.coderabbit.gallery.vsassets.io
 +.copilot.cloud.microsoft
