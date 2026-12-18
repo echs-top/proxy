@@ -3438,6 +3438,7 @@ gspe12-cn-ssl.ls.apple.com
 gspe85-cn-ssl.ls.apple.com
 maps.apple.com
 +.amp-api.media.apple.com
+amp-api-edge.media.apple.com
 +.mesu.apple.com
 +.music.apple.com
 +.ocsp.apple.com
@@ -14925,6 +14926,7 @@ download.visualstudio.microsoft.com
 +.mnbvbqw.com
 +.mnbvdfg.com
 +.mnbvtgv.com
++.moark.com
 +.mob.com
 +.mobaibox.com
 +.mobdeveloper.com
@@ -20045,6 +20047,7 @@ alibaba.cdn.steampipe.steamcontent.com
 +.t8tms.com
 +.t9tms.com
 +.ta4kj.com
++.tabbit.com
 +.tableauxmly.com
 +.tacobellchina.com
 +.tacool.com

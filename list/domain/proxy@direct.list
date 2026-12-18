@@ -67,6 +67,7 @@ gspe12-cn-ssl.ls.apple.com
 gspe85-cn-ssl.ls.apple.com
 maps.apple.com
 +.amp-api.media.apple.com
+amp-api-edge.media.apple.com
 +.mesu.apple.com
 +.music.apple.com
 +.ocsp.apple.com

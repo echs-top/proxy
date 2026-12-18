@@ -3347,6 +3347,7 @@ pd-nk.itunes.apple.com
 play.itunes.apple.com
 podcasts.itunes.apple.com
 radio.itunes.apple.com
+sandbox.itunes.apple.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
 search.itunes.apple.com
@@ -3378,6 +3379,7 @@ gspe79-cn-ssl.ls.apple.com
 gspe85-cn-ssl.ls.apple.com
 maps.apple.com
 amp-api.media.apple.com
+amp-api-edge.media.apple.com
 mesu.apple.com
 music.apple.com
 amp-api.music.apple.com
@@ -14865,6 +14867,7 @@ download.visualstudio.microsoft.com
 +.mnbvbqw.com
 +.mnbvdfg.com
 +.mnbvtgv.com
++.moark.com
 +.mob.com
 +.mobaibox.com
 +.mobdeveloper.com
@@ -19982,6 +19985,7 @@ images-cn-8.ssl-images-amazon.com
 +.t8tms.com
 +.t9tms.com
 +.ta4kj.com
++.tabbit.com
 +.tableauxmly.com
 +.tacobellchina.com
 +.tacool.com
