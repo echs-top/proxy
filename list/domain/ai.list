@@ -34,6 +34,7 @@
 +.qwen.ai
 +.qwenlm.ai
 +.sider.ai
++.suno.ai
 +.syntx.ai
 +.tabbit.ai
 +.tapnow.ai
@@ -45,6 +46,8 @@
 +.x.ai
 +.youmind.ai
 +.claude.app
++.lovable.app
++.v0.app
 +.cline.bot
 +.windsurf.build
 +.chatgpt.livekit.cloud
@@ -148,6 +151,7 @@ notebooklm-pa.googleapis.com
 +.gemini.gstatic.com
 +.langchain.com
 +.llama.com
++.lovableproject.com
 +.magnific.com
 +.manuscdn.com
 +.marscode.com
@@ -172,6 +176,7 @@ openai.qualtrics.com
 +.searchgpt.com
 +.sora.com
 +.spicywriter.com
++.suno.com
 +.windsurf.com
 +.stitch.withgoogle.com
 +.grok.x.com
@@ -183,7 +188,9 @@ openai.qualtrics.com
 +.claudepages.dev
 ai.google.dev
 +.kiro.dev
++.lovable.dev
 +.openspec.dev
++.v0.dev
 +.diabrowser.engineering
 +.antigravity-unleash.goog
 antigravity.static.usercontent.goog
@@ -224,6 +231,7 @@ openaicom.imgix.net
 copilotprodattachments.blob.core.windows.net
 openaiassets.blob.core.windows.net
 openaicomproductionae4b.blob.core.windows.net
++.bolt.new
 +.claude.new
 +.comfy.org
 +.comfyci.org
