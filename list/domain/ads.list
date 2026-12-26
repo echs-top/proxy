@@ -1112,6 +1112,7 @@ pay.sboot.cn
 +.online.sh.cn
 +.api.shanghailingye.cn
 bid.shanghailingye.cn
+sdk-adx.shanghailingye.cn
 +.shanhutech.cn
 shihuo.log.shihuocdn.cn
 shihuo-new.log.shihuocdn.cn
@@ -1123,6 +1124,7 @@ shihuo-new.log.shihuocdn.cn
 +.shuzilm.cn
 adservice.sigmob.cn
 dc.sigmob.cn
+tm.sigmob.cn
 +.siguatv.cn
 +.adblock.sina.cn
 +.ad.cj.sina.cn
@@ -2119,6 +2121,7 @@ m1.ad.10010.com
 +.66l11y82dn.com
 +.sdk-track.66mobi.com
 +.bj.ad.track.66mobi.com
+tstatic.66mobi.com
 +.6711.com
 +.kl.67it.com
 +.67qlvj0jcj.com
@@ -6086,6 +6089,7 @@ knicks.jd.com
 +.log-sdk.ksapisrv.com
 +.multi-az-ulog.ksapisrv.com
 +.ulog.ksapisrv.com
+ulog-sdk.ksapisrv.com
 +.ulogjs.ksapisrv.com
 +.ulogs1.ksapisrv.com
 +.ulogs2.ksapisrv.com
@@ -6961,6 +6965,7 @@ browser.events.data.msn.com
 +.nb4ds7c13d.com
 +.nb5a7g5r1.com
 +.nbwsj9gnd.com
+ad.nbxskeji.com
 +.ncaudienceexchange.com
 +.ncb6t8bn4.com
 +.ncnwmwomz.com
@@ -7365,16 +7370,7 @@ api-access.pangolin-sdk-toutiao5.com
 +.permutive.com
 +.personagraph.com
 +.pfk94y5ke.com
-pglstatp-toutiao.com
-lf3-ad-union-sdk.pglstatp-toutiao.com
-lf6-ad-union-sdk.pglstatp-toutiao.com
-p1-be-pack-sign.pglstatp-toutiao.com
-p2-be-pack-sign.pglstatp-toutiao.com
-p3-be-pack-sign.pglstatp-toutiao.com
-p4-be-pack-sign.pglstatp-toutiao.com
-p5-be-pack-sign.pglstatp-toutiao.com
-p6-be-pack-sign.pglstatp-toutiao.com
-sf3-fe-tos.pglstatp-toutiao.com
++.pglstatp-toutiao.com
 +.pgmediaserve.com
 +.pgpartner.com
 +.analytics.phando.com
@@ -7722,6 +7718,7 @@ uedas.qidian.com
 +.dmplog.qq.com
 +.dp3.qq.com
 +.e.qq.com
+union.eff.qq.com
 +.fodder.qq.com
 +.fusion.qq.com
 +.fw.qq.com
@@ -8304,6 +8301,7 @@ smetrics.samsung.com
 +.shuiguo.com
 umini.shujupie.com
 +.ad.shunchangzhixing.com
+report.shunchangzhixing.com
 +.shunlianhudong.com
 +.js.shunqi.com
 +.trk.bc.shutterfly.com
