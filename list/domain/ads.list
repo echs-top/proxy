@@ -5853,6 +5853,7 @@ knicks.jd.com
 +.log.jd.com
 +.blackhole.m.jd.com
 +.cc.m.jd.com
+ex.m.jd.com
 +.jpushjd.m.jd.com
 +.mapi.m.jd.com
 +.stat.m.jd.com
@@ -5863,6 +5864,7 @@ knicks.jd.com
 +.orbit.jd.com
 +.policy.jd.com
 +.sgm-w.jd.com
+sh.jd.com
 +.skdisplay.jd.com
 +.ads.union.jd.com
 +.uranus.jd.com
@@ -8697,6 +8699,7 @@ api.statsig.com
 +.sc-report.tantanapp.com
 +.seiya.tantanapp.com
 +.tanv.com
+bdlog.tanx.com
 +.cdn.tanx.com
 +.click.tanx.com
 +.cms.tanx.com
@@ -8897,6 +8900,7 @@ ws.tapjoyads.com
 +.analytics.tiktok.com
 business-api.tiktok.com
 +.mcs-va.tiktok.com
+analytics.us.tiktok.com
 +.mcs-va.tiktokv.com
 +.timeprince.com
 +.engage.tines.com
@@ -9582,6 +9586,7 @@ o-sdk.mediation.unity3d.com
 +.volcano98.com
 +.apm.volccdn.com
 klink.volceapplog.com
+toblog.volceapplog.com
 +.httpdns.volcengineapi.com
 +.apmplus.ap-southeast-1.volces.com
 +.apmplus.volces.com
@@ -9707,13 +9712,24 @@ klink.volceapplog.com
 +.weiakbtck.com
 +.ad.weibo.com
 +.alitui.weibo.com
-biz.weibo.com
 adstrategy.biz.weibo.com
+brandvideo.biz.weibo.com
+cheka.biz.weibo.com
+kadmimage.biz.weibo.com
+sdkaction.biz.weibo.com
+sdkclick.biz.weibo.com
+sdkmonitor.biz.weibo.com
+vs.biz.weibo.com
 +.tui.weibo.com
 adimg.uve.weibo.com
 bootpreload.uve.weibo.com
+bootrealtime.uve.weibo.com
 datacollection.uve.weibo.com
+preload-click.uve.weibo.com
+preload-impression.uve.weibo.com
 sdkapp.uve.weibo.com
+sdkclick.uve.weibo.com
+wbapp.uve.weibo.com
 +.widget.weibo.com
 +.api-z.weidian.com
 +.logtake.weidian.com
@@ -10154,7 +10170,6 @@ xlviirdr.com
 ads.auctions.yahoo.com
 log.fc.yahoo.com
 ads.finance.yahoo.com
-gemini.yahoo.com
 geo.yahoo.com
 +.marketingsolutions.yahoo.com
 analytics.query.yahoo.com
