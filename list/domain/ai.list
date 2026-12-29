@@ -131,6 +131,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 +.notebook.google.com
 +.notebooklm.google.com
 +.opal.google.com
++.stitch.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aisandbox-pa.googleapis.com
@@ -147,6 +148,7 @@ notebooklm-pa.googleapis.com
 labstailwind.pa.googleapis.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
+stitch.googleapis.com
 +.grok.com
 +.grokbot.com
 +.grokipedia.com

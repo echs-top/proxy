@@ -993,12 +993,15 @@ link.theplatform.com
 +.youtube.com
 +.youtube-3rd-party.com
 +.youtube-nocookie.com
++.youtubebrandcast.com
 +.youtubeeducation.com
 +.youtubefanfest.com
 +.youtubegaming.com
 +.youtubego.com
 +.youtubekids.com
 +.youtubemobilesupport.com
++.youtubemusic.com
++.youtubetv.com
 +.ytimg.com
 +.yzzk.com
 +.zaobao.com
@@ -1013,6 +1016,7 @@ himalaya-exchange.zendesk.com
 +.zwtvusa.com
 +.youtube.co.cr
 +.youtube.cr
++.youtube.com.cy
 +.epochtimes.cz
 +.velkaepocha.cz
 +.youtube.cz
@@ -1029,6 +1033,7 @@ himalaya-exchange.zendesk.com
 +.youtube.com.do
 +.foxsports.com.ec
 +.youtube.com.ec
++.youtube.ec
 +.youtube.com.ee
 +.thismon.ee
 +.youtube.ee
@@ -1125,6 +1130,7 @@ himalaya-exchange.zendesk.com
 +.unwire.hk
 +.youtube.hk
 +.youtube.com.hn
++.youtube.hn
 +.youtube.com.hr
 +.youtube.hr
 +.youtube.co.hu
@@ -1132,6 +1138,7 @@ himalaya-exchange.zendesk.com
 +.youtube.hu
 +.youtube.co.id
 +.youtubego.co.id
++.youtube.id
 +.youtubego.id
 +.mailonsunday.ie
 +.skysports.ie
@@ -1187,6 +1194,7 @@ himalaya-exchange.zendesk.com
 +.youtube.iq
 +.youtube.is
 +.cnn.it
++.youtube.co.it
 +.epochtimes.it
 +.huffingtonpost.it
 +.skyoceanrescue.it
@@ -1262,6 +1270,7 @@ himalaya-exchange.zendesk.com
 +.tvnaviweb.jp
 +.youtube.jp
 +.youtube.co.ke
++.youtube.com.kh
 +.bloomberg.co.kr
 +.epochtimes.co.kr
 +.ntdtv.co.kr
@@ -1275,6 +1284,7 @@ himalaya-exchange.zendesk.com
 +.youtube.kz
 +.youtube.la
 +.youtube.com.lb
++.youtube.li
 +.rtde.life
 +.book1917.live
 +.rtde.live
@@ -1289,6 +1299,7 @@ himalaya-exchange.zendesk.com
 +.youtube.co.ma
 +.youtube.ma
 +.youtube.md
++.youtube.co.me
 +.my-magazine.me
 +.nytcn.me
 +.rtde.me
@@ -1404,9 +1415,11 @@ vs-hls-pushb-uk-live.akamaized.net
 +.youtube.com.ng
 +.youtube.ng
 +.nhk
++.youtube.co.ni
 +.youtube.com.ni
 +.youtube.ni
 +.businessinsider.nl
++.youtube.co.nl
 +.epochtimes.nl
 +.youtube.nl
 +.youtube.no
@@ -1532,6 +1545,7 @@ vs-hls-pushb-uk-live.akamaized.net
 +.1917live.red
 +.youtube.com.ro
 +.youtube.ro
++.youtube.co.rs
 +.reut.rs
 +.rt.rs
 +.tmsnrt.rs
